@@ -32,7 +32,7 @@ const util = require('util');
 // KONFIGURASI
 // ==========================================
 const CONFIG = {
-    owner: ['6281234567890', '6289876543210'], // GANTI DENGAN NOMOR OWNER!
+    owner: ['6285385747722', '6283125991561'], // GANTI DENGAN NOMOR OWNER!
     vip: [],
     botName: 'JARFIS BOT ULTIMATE',
     prefix: '!',
